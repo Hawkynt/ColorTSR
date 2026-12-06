@@ -19,6 +19,8 @@
 
 > A tiny terminate-and-stay-resident program for MS-DOS that recolours the text screen in the background, giving plain text-mode editors like EDIT, Turbo Pascal or Power BASIC live syntax highlighting — digits, operators, brackets and string literals each get their own colour while you type, on machines that never had it built in.
 
+![ColorTSR](docs/hero.svg)
+
 ## 🧭 Vision
 
 Text-mode editors on MS-DOS never had syntax highlighting, and the machines that ran them are long
