@@ -27,9 +27,12 @@ the text screen for syntax highlighting in text-mode editors. Built via
    behavioral changes, exercise the TSR under DOSBox with a real text-mode
    editor. Update the README when switches/behavior change; `CHANGELOG.md`
    is generated — never edit it by hand.
-2. **Commit** (rules above) and **push**.
-3. **Wait for CI**; on `main` a green CI triggers the nightly (prerelease +
-   GFS prune). Fix and loop until everything is green.
+2. **Commit** (rules above), **push** to a working branch and open a pull request to `main`.
+3. **Wait for the gate run** on your pull request's head. Once it is green the merge train batches
+   the pull request with the others, runs the full battery once on the batch and merges it — the
+   owner's pull requests automatically, anybody else's after the owner comments `/merge`. Never push
+   to `main`, never merge by hand. A red batch comes back as a failed `train/full` status and a
+   comment with the run link; a merge triggers the nightly (dated prerelease + GFS prune).
 
 Stable releases are **manual** (`gh workflow run release.yml`) — never cut
 one unless explicitly asked.
